@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola 👋, soy Devv3k
 
-<!--
-**Devv3k/Devv3k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst en formación** | Excel avanzado · Power BI · SQL · Python
 
-Here are some ideas to get you started:
+Transformo datos en decisiones de negocio. Estoy construyendo mi portafolio
+con proyectos reales de análisis, y documento cada paso: la limpieza, las
+decisiones que tomo y lo que encuentro en los datos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos
+
+En progreso: Análisis de ventas retail | Excel | ¿Qué categorías generan ganancia y cuáles pierden dinero?
+
+*Próximos: análisis con SQL y dashboard en Power BI.*
+
+## Contacto
+- [LinkedIn](https:)
+- 
