@@ -1,17 +1,16 @@
-# Hola 👋, soy Devv3k
+# Hi 👋, I'm Devv3k
 
-**Data Analyst en formación** | Excel avanzado · Power BI · SQL · Python
+**Self-taught Data Analyst in tranning** | Excel · Power Query · Power Pivot
 
-Transformo datos en decisiones de negocio. Estoy construyendo mi portafolio
-con proyectos reales de análisis, y documento cada paso: la limpieza, las
-decisiones que tomo y lo que encuentro en los datos.
+I am learning data analysis on my own, with free resources. My goal is to start my carreer as a junior data analyst.
+I am building a portfolio with real data projects. I document each step: the cleaning, my decisions and what i find in the data.
 
-## Proyectos
+## Learning Path
+Excel --> Power BI --> SQL --> Python
 
-En progreso: Análisis de ventas retail | Excel | ¿Qué categorías generan ganancia y cuáles pierden dinero?
+## Projects
+My portfolio projects will be added here as i publish them.
 
-*Próximos: análisis con SQL y dashboard en Power BI.*
-
-## Contacto
-- [LinkedIn](https:)
-- 
+## Contact
+- LinkedIn: coming soon
+- Email: coming soon
