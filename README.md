@@ -1,5 +1,5 @@
 # Hi 👋, I'm Devv3k
-🇪🇸 [Leer en español](https://github.com/Devv3k/Devv3k/blob/main/README.es.md)
+[Español](https://github.com/Devv3k/Devv3k/blob/main/README.es.md)
 
 **Self-taught Data Analyst in training** | Excel · Power Query · Power Pivot
 
